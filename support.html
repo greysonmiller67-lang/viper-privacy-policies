@@ -3,24 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Viper — Support</title>
+<title>Coilo — Support</title>
 <style>
   :root { color-scheme: light dark; }
   body { max-width: 680px; margin: 0 auto; padding: 24px 20px 60px; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1c2733; background: #ffffff; }
-  h1 { font-size: 1.7em; }
+  h1 { font-size: 1.7em; margin-bottom: .2em; }
   h2 { font-size: 1.15em; margin-top: 1.8em; }
   a { color: #0b6ea8; }
   .card { border: 1px solid #d5dde5; border-radius: 12px; padding: 16px 18px; margin-top: 14px; }
+  .sub { color: #5b6b7c; margin-top: 0; }
+  .q { font-weight: 600; }
+  p.a { margin-top: .2em; }
   @media (prefers-color-scheme: dark) {
     body { color: #dfe7ef; background: #0d1117; }
     a { color: #58a6ff; }
     .card { border-color: #2c3644; }
+    .sub { color: #97a5b5; }
   }
 </style>
 </head>
 <body>
-<h1>Viper — Support</h1>
-<p>Viper is an arcade snake game: grow through a giant neon arena against AI rivals and ghost snakes replaying real players' runs.</p>
+<h1>Coilo — Support</h1>
+<p class="sub">Formerly released as <strong>Viper</strong> — same game, same developer, new name.</p>
+<p>Coilo is an arcade snake game: grow through a giant neon arena against AI rivals and ghost snakes replaying real players' runs.</p>
 
 <div class="card">
   <h2 style="margin-top:0">Contact</h2>
@@ -29,14 +34,53 @@
   <p>We aim to reply within a few days.</p>
 </div>
 
-<h2>Common questions</h2>
-<p><strong>My purchase didn't arrive.</strong> Open <em>Settings &rarr; Restore Purchases</em> inside the app. If it still doesn't appear, email us with the store receipt.</p>
-<p><strong>How do I change the name shown on my ghost runs?</strong> <em>Settings &rarr; Player</em> — change it any time.</p>
-<p><strong>How do I remove my recorded runs?</strong> Email us from the address above and we'll delete them from the server.</p>
-<p><strong>Does the game work offline?</strong> Yes — the core game is fully offline; ghost snakes sync when you're online.</p>
-<p><strong>How do I clear my data?</strong> <em>Settings &rarr; Reset progress</em> clears everything stored on your device.</p>
+<h2>Purchases</h2>
+
+<p class="q">My purchase didn't arrive.</p>
+<p class="a">Open <em>Settings &rarr; Restore Purchases</em> inside the app. If it still doesn't appear, email us with the store receipt.</p>
+
+<p class="q">What does Restore Purchases bring back?</p>
+<p class="a">One-time purchases — Remove Ads, the All Skins Pack, the Starter Bundle, and any individual skin or board you bought. The Coilo Pass and coin packs are not restored this way: the pass is a 30-day period the app tracks, and coins are spent from your balance.</p>
+
+<p class="q">Does the Coilo Pass renew automatically?</p>
+<p class="a">No. It is a one-time purchase covering 30 days and it never auto-renews — there is no subscription to cancel. Buying it again while it is still active adds another 30 days to the time you have left.</p>
+
+<p class="q">My Coilo Pass ended and my skin changed back.</p>
+<p class="a">That is expected. While the pass is active it unlocks every skin and board; when the 30 days end, anything you had only through the pass locks again and your snake returns to a skin you own outright. Skins bought with coins, earned through achievements, or purchased individually are never affected.</p>
+
+<p class="q">⚠️ I reset my progress and lost my pass.</p>
+<p class="a"><em>Settings &rarr; Reset progress</em> clears everything stored on your device, and that includes any days remaining on an active Coilo Pass — it cannot be undone from inside the app. Your one-time purchases come back on their own the next time you open the game. If you reset while a pass was still running, email us with your receipt and we will sort it out.</p>
+
+<h2>Skins and unlocks</h2>
+
+<p class="q">A skin I unlocked with ads has disappeared.</p>
+<p class="a">Snake skins unlocked by watching ads are available for 30 days from the moment you unlock them. When that time is up the skin locks again and you can unlock it once more by watching the ads again. This is shown on the skin's card in the shop as "AD SKIN · <em>N</em>d LEFT", and in the dialog before you watch. Arena boards and food styles unlocked with ads do not expire, and anything bought with coins or money is permanent.</p>
+
+<p class="q">How do I get skins without watching ads or paying?</p>
+<p class="a">Coins earn everything in the shop. You also unlock skins through achievements and high scores, and the daily missions, streak calendar and Weekly Challenge all pay coins.</p>
+
+<h2>Playing</h2>
+
+<p class="q">How do I change the name shown on my ghost runs?</p>
+<p class="a"><em>Settings &rarr; Player</em> — change it any time.</p>
+
+<p class="q">How do I remove my recorded runs?</p>
+<p class="a">Email us from the address above and we'll delete them from the server.</p>
+
+<p class="q">Does the game work offline?</p>
+<p class="a">Yes — the snake game itself is fully playable offline with no account. Ghost snakes sync when you're online, and ads need a connection.</p>
+
+<p class="q">Why do I see other players' names on rival snakes?</p>
+<p class="a">Those are ghost snakes: recordings of real runs other players have set, replayed in your arena under the display name they chose. They are not live opponents, and they cannot see you.</p>
+
+<p class="q">How do I clear my data?</p>
+<p class="a"><em>Settings &rarr; Reset progress</em> clears everything stored on your device. See the warning about the Coilo Pass above.</p>
 
 <h2>Privacy</h2>
-<p>See the <a href="./index.html">Viper Privacy Policy</a>.</p>
+<!-- Link target: the privacy policy is hosted as this site's index.html, so "./" resolves
+     to it whether the server serves /<repo>/ or /<repo>/index.html. If this page is ever
+     moved to an extensionless path (e.g. /support), replace this with the ABSOLUTE url —
+     a relative link broke exactly this cross-link on Inkbloom. -->
+<p>See the <a href="./">Coilo Privacy Policy</a>.</p>
 </body>
 </html>
